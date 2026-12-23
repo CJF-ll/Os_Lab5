@@ -2,3 +2,5 @@ pc
 pool
 *.o
 *.bak
+/main
+/client
