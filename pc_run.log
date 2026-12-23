@@ -1,0 +1,26 @@
+EMPTY: consumer waits
+produce 1, count 1
+produce 2, count 2
+produce 3, count 3
+FULL: producer waits
+consume 1, count 2
+produce 4, count 3
+FULL: producer waits
+consume 2, count 2
+produce 5, count 3
+FULL: producer waits
+consume 3, count 2
+produce 6, count 3
+FULL: producer waits
+consume 4, count 2
+produce 7, count 3
+FULL: producer waits
+consume 5, count 2
+produce 8, count 3
+FULL: producer waits
+consume 6, count 2
+produce 9, count 3
+consume 7, count 2
+consume 8, count 1
+consume 9, count 0
+PASS: all 9 items consumed in order
